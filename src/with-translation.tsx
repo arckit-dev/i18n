@@ -1,5 +1,5 @@
 /* v8 ignore file */
-import type { InjectionKey } from 'piqure/src/Providing';
+import type { InjectionKey } from 'piqure';
 import type { ReactNode } from 'react';
 import { TRANSLATION } from './translation';
 import type { Namespace, TypedTFunction } from './types';

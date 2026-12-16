@@ -1,5 +1,5 @@
 /* v8 ignore file */
-import type { InjectionKey } from 'piqure/src/Providing';
+import type { InjectionKey } from 'piqure';
 import { createWithTranslation } from './with-translation';
 
 type Inject = <T>(key: InjectionKey<T>) => T;
