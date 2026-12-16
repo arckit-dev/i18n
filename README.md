@@ -6,7 +6,7 @@ Internationalization with i18next, language detection, and React provider suppor
 [![npm downloads](https://img.shields.io/npm/dm/@arckit/i18n)](https://www.npmjs.com/package/@arckit/i18n)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@arckit/i18n)](https://bundlephobia.com/package/@arckit/i18n)
 [![codecov](https://codecov.io/gh/arckit-dev/i18n/graph/badge.svg)](https://codecov.io/gh/arckit-dev/i18n)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 ## 📑 Table of Contents
 
